@@ -1,0 +1,148 @@
+QUESTION: Explain what a function does
+EXPECTED: explain   GOT: explain
+REPLY:
+Concept Explanation: A function is a reusable block of code that performs a specific task, like a kitchen gadget you can use many times. You give it inputs (arguments), it does something, and it can give back a result (return value).
+
+Code Example:
+def greet(name):
+    # create a greeting message
+    return "Hello, " + name + "!"
+
+print(greet("Alice"))  # prints Hello, Alice!
+
+Practice Exercise: Write a function called add_one that takes a number and returns the number plus one. Test it with the number 5.
+----------------------------------------
+
+QUESTION: What is a variable?
+EXPECTED: explain   GOT: explain
+REPLY:
+Concept Explanation: A variable is like a labeled box where you can store a value, such as a number or text, and later retrieve it using the label.
+
+Code Example:
+age = 25            # store a number in the box named age
+name = "Alice"      # store text in the box named name
+print(age)          # prints 25
+print(name)         # prints Alice
+
+Practice Exercise: Create a variable called favorite_color, assign it your favorite color as a string, and then print it.
+----------------------------------------
+
+QUESTION: Show me an example of a for loop
+EXPECTED: example   GOT: example
+REPLY:
+Code Example:
+# print numbers 0 to 4
+for i in range(5):        # i takes values 0,1,2,3,4
+    print(i)              # show each value
+
+Try This:
+Change the 5 to 8 in range(5) and run again. You'll see numbers 0‑7 printed.
+----------------------------------------
+
+QUESTION: Show me an example using a dictionary
+EXPECTED: example   GOT: example
+REPLY:
+Code Example:
+# create a dictionary of fruits and their colors
+fruits = {"apple": "red", "banana": "yellow", "grape": "purple"}   # key = fruit, value = color
+print(fruits["apple"])      # get the color of an apple
+fruits["orange"] = "orange" # add a new fruit
+print(fruits)               # show the whole dictionary
+del fruits["banana"]        # remove banana
+print(fruits)               # dictionary after deletion
+
+Try This:
+Change the line that adds orange to use a different fruit, like "pear": "green". Run the code again to see the new entry.
+----------------------------------------
+
+QUESTION: Why doesn't my code work?
+for i in range(5)
+    print(i)
+EXPECTED: debug   GOT: debug
+REPLY:
+Problem: You missed a colon at the end of the for statement (line 1), causing a syntax error.
+
+Fixed Code:
+for i in range(5):  # added missing colon
+    print(i)
+
+Tip: Always end control statements (for, if, while, etc.) with a colon.
+----------------------------------------
+
+QUESTION: I get an error:
+def add(a, b):
+return a + b
+EXPECTED: debug   GOT: debug
+REPLY:
+Problem: The `return` line is not indented, so Python doesn’t know it belongs to the function body (line 2).
+
+Fixed Code:
+def add(a, b):
+    return a + b  # indented this line inside the function
+
+Tip: Always indent the code inside a function (use 4 spaces).
+----------------------------------------
+
+QUESTION: Give me a problem about while loops
+EXPECTED: exercise   GOT: exercise
+REPLY:
+Practice Exercise:
+Write a program that uses a while loop to print the numbers from 1 to 5, each on its own line.
+
+Expected Output:
+1
+2
+3
+4
+5
+
+Hint:
+Start a variable at 1. Loop while it is less than or equal to 5. Inside the loop, print the variable and then add 1 to it.
+
+When you’re ready, type **/code**, paste your solution, and use the question “Here is my answer”.
+----------------------------------------
+
+QUESTION: I want a practice exercise on lists
+EXPECTED: exercise   GOT: exercise
+REPLY:
+Practice Exercise:
+Create a list called `colors` that contains three color names of your choice.
+Print the first color in the list.
+
+Expected Output:
+Your first color name (e.g., `Red`)
+
+Hint:
+Use square brackets `[]` to define a list and index `0` for the first item.  
+
+When you're ready, type **/code**, paste your solution, and use the question "Here is my answer".
+----------------------------------------
+
+QUESTION: Here is my answer:
+for n in range(1, 6):
+    print(n * 2)
+EXPECTED: feedback   GOT: feedback
+REPLY:
+Good: You used range(1, 6) correctly and multiplied each number by 2 to get the even numbers.  
+
+Improve: Try naming the loop variable something descriptive, like "i" or "num", to make the purpose clearer.  
+
+Score: Correct  
+
+Great job—keep it up!
+----------------------------------------
+
+QUESTION: Check my solution:
+total = 0
+for x in [1, 2, 3]:
+    total += x
+print(total)
+EXPECTED: feedback   GOT: feedback
+REPLY:
+Good: You used a clear accumulator variable and a simple for‑loop to add each item.  
+Improve: Remember you can also use Python’s built‑in sum() function for a shorter solution – try looking it up.  
+Score: Correct  
+
+Great job! Keep experimenting.
+----------------------------------------
+
