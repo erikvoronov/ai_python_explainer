@@ -1,10 +1,14 @@
 import os
+import sys
 from dotenv import load_dotenv
 from openai import OpenAI
 from prompts import BASE_PROMPT, MODE_PROMPTS
 import tiktoken
 
 load_dotenv()
+
+if os.getenv('GROQ_API_KEY') == '' or os.getenv('GROQ_API_KEY') is None:
+    sys.exit('ERROR: \n\nEnter your API Key into the .env variable.')
 
 MODEL = 'openai/gpt-oss-120b'
 
